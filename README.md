@@ -24,3 +24,11 @@ Beyond basic RFM (Recency, Frequency, Monetary), the model leverages advanced cu
 2. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
+Run the Streamlit Dashboard:
+   streamlit run app.py
+
+
+   <img width="1129" height="275" alt="image" src="https://github.com/user-attachments/assets/33dd0cc7-5c1e-4a11-aa44-db63834ff38c" />
+
+   <img width="1300" height="604" alt="Screenshot 2026-06-22 170602" src="https://github.com/user-attachments/assets/b7652576-b6a8-4722-9530-3a5d06185edd" />
+
